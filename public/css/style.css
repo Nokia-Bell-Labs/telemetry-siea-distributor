@@ -1,0 +1,26 @@
+/**
+*
+* Copyright 2026 Nokia
+# Licensed under the BSD 3-Clause License.
+# SPDX-License-Identifier: BSD-3-Clause
+
+'''
+@author: Joerg.Abendroth
+@author: norbert.goetze
+'''
+
+ */
+
+body {
+  #background-color: white;
+  background-image: url('../images/TELEMETRY.JPG');
+  background-size:cover;
+  #background-size:contain;
+  background-repeat: no-repeat;
+}
+
+button { 
+  width: 200px;
+  height: 60px;
+  font-size: 20px;
+} 
