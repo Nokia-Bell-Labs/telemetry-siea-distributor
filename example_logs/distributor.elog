@@ -1,0 +1,43 @@
+# Copyright 2026 Nokia
+# Licensed under the BSD 3-Clause License.
+# SPDX-License-Identifier: BSD-3-Clause
+
+'''
+@author: Joerg.Abendroth
+'''
+
+
+2026-10-05 08:50:34,607 INFO: Options:
+               --log: ./logs/distributor.log
+             --trace: INFO
+               --cfg: ./cfg/distributor.cfg
+             --timer: 25
+              --name: distributor
+2026-10-05 08:50:34,619 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: connecting to 192.168.1.228:9092 [('192.168.1.228', 9092) IPv4]
+2026-10-05 08:50:34,619 INFO: Probing node bootstrap-0 broker version
+2026-10-05 08:50:34,636 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: Connection complete.
+2026-10-05 08:50:34,764 INFO: Broker version identified as 2.5.0
+2026-10-05 08:50:36,986 INFO: good configHandler file
+2026-10-05 08:50:36,986 INFO: [05/Oct/2026:08:50:36] ENGINE Bus STARTING
+2026-10-05 08:50:36,989 INFO: [05/Oct/2026:08:50:36] ENGINE Started monitor thread 'Autoreloader'.
+2026-10-05 08:50:37,092 INFO: [05/Oct/2026:08:50:37] ENGINE Serving on http://0.0.0.0:5000
+2026-10-05 08:50:37,092 INFO: [05/Oct/2026:08:50:37] ENGINE Bus STARTED
+2026-10-05 08:52:03,253 INFO: processing medium priority express event
+2026-10-05 08:52:03,254 INFO: medium priority express event received: {'topic': 'nadAnomalyExpressReport', 'attachments': {'timestamp': '2026-10-05 07:51:39', 'severity': 'YELLOW', 'value': 0.5301300539849275, 'subject': 'robot', 'supplementary-details': {'error': 1.0, 'upDownCnt': 6}, 'type': 'Component Anomaly Detection', 'source': 'NAD Event', 'nad_robot_express_statistics': {'YELLOW': 1}}, 'aggregatorTaskId': '29e50667-60f9-4aff-a80f-4e48685abda3', 'aggregatorTS': 1733298723.2380812}
+2026-10-05 08:52:03,254 INFO: mediumPriorityExpress Task 29e50667-60f9-4aff-a80f-4e48685abda3 = {'topic': 'nadAnomalyExpressReport', 'attachments': {'timestamp': '2026-10-05 07:51:39', 'severity': 'YELLOW', 'value': 0.5301300539849275, 'subject': 'robot', 'supplementary-details': {'error': 1.0, 'upDownCnt': 6}, 'type': 'Component Anomaly Detection', 'source': 'NAD Event', 'nad_robot_express_statistics': {'YELLOW': 1}}, 'aggregatorTaskId': '29e50667-60f9-4aff-a80f-4e48685abda3', 'aggregatorTS': 1733298723.2380812}
+2026-10-05 08:52:03,254 INFO: sending medium priority express message to SIEA --> {"timestamp": "2026-10-05 07:51:39", "severity": "YELLOW", "value": 0.5301300539849275, "subject": "robot", "supplementary-details": {"error": 1.0, "upDownCnt": 6}, "type": "Component Anomaly Detection", "source": "NAD Event", "nad_robot_express_statistics": {"YELLOW": 1}, "SieaTaskId": "1-29e50667-60f9-4aff-a80f-4e48685abda3", "topic": "nadAnomalyExpressReport", "serviceLevel": "medium"}
+2026-10-05 08:52:03,257 WARNING: t1
+2026-10-05 08:52:03,727 WARNING: t3
+2026-10-05 08:52:04,655 INFO: <BrokerConnection node_id=1 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: connecting to 192.168.1.228:9092 [('192.168.1.228', 9092) IPv4]
+2026-10-05 08:52:04,670 INFO: <BrokerConnection node_id=1 host=192.168.1.228:9092 <connecting> [IPv4 ('192.168.1.228', 9092)]>: Connection complete.
+2026-10-05 08:52:04,670 INFO: <BrokerConnection node_id=bootstrap-0 host=192.168.1.228:9092 <connected> [IPv4 ('192.168.1.228', 9092)]>: Closing connection. 
+2026-10-05 08:52:04,702 INFO: medium priority express task sent
+2026-10-05 08:52:04,703 INFO: 127.0.0.1 - - [05/Oct/2026:08:52:04] "POST /medium_priority_express_event HTTP/1.1" 200 33 "" "python-requests/2.22.0"
+2026-10-05 08:52:04,707 INFO: processing medium priority event
+2026-10-05 08:52:04,707 INFO: medium priority event received: {'topic': 'nadAnomalyReport', 'attachments': {'timestamp': '2026-10-05 07:51:39', 'severity': 'YELLOW', 'value': 0.5301300539849275, 'subject': 'robot', 'supplementary-details': {'error': 1.0, 'upDownCnt': 6}, 'type': 'Component Anomaly Detection', 'source': 'NAD Event', 'nad_robot_statistics': {'YELLOW': 1}}, 'aggregatorTaskId': '29e50667-60f9-4aff-a80f-4e48685abda3', 'aggregatorTS': 1733298723.2380812}
+2026-10-05 08:52:04,707 INFO: medium priority task 29e50667-60f9-4aff-a80f-4e48685abda3 has set the active flag
+2026-10-05 08:52:05,164 INFO: mediumPriority Task 29e50667-60f9-4aff-a80f-4e48685abda3 = {'topic': 'nadAnomalyReport', 'attachments': {'timestamp': '2026-10-05 07:51:39', 'severity': 'YELLOW', 'value': 0.5301300539849275, 'subject': 'robot', 'supplementary-details': {'error': 1.0, 'upDownCnt': 6}, 'type': 'Component Anomaly Detection', 'source': 'NAD Event', 'nad_robot_statistics': {'YELLOW': 1}}, 'aggregatorTaskId': '29e50667-60f9-4aff-a80f-4e48685abda3', 'aggregatorTS': 1733298723.2380812}
+2026-10-05 08:52:05,164 INFO: sending medium priority message to SIEA --> {"timestamp": "2026-10-05 07:51:39", "severity": "YELLOW", "value": 0.5301300539849275, "subject": "robot", "supplementary-details": {"error": 1.0, "upDownCnt": 6}, "type": "Component Anomaly Detection", "source": "NAD Event", "nad_robot_statistics": {"YELLOW": 1}, "SieaTaskId": "2-29e50667-60f9-4aff-a80f-4e48685abda3", "topic": "nadAnomalyReport", "serviceLevel": "medium"}
+2026-10-05 08:52:05,167 WARNING: t1
+2026-10-05 08:52:05,635 WARNING: t3
+2026-10-05 08:52:07,591 INFO: the SIEA did not take over a medium priority task so far
